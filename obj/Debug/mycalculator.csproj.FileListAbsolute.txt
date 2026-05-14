@@ -1,0 +1,10 @@
+C:\Users\hp\Desktop\computing_bsu\mycalculator\obj\Debug\mycalculator.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\computing_bsu\mycalculator\obj\Debug\mycalculator.Form1.resources
+C:\Users\hp\Desktop\computing_bsu\mycalculator\obj\Debug\mycalculator.Properties.Resources.resources
+C:\Users\hp\Desktop\computing_bsu\mycalculator\obj\Debug\mycalculator.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\computing_bsu\mycalculator\obj\Debug\mycalculator.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\computing_bsu\mycalculator\bin\Debug\mycalculator.exe.config
+C:\Users\hp\Desktop\computing_bsu\mycalculator\bin\Debug\mycalculator.exe
+C:\Users\hp\Desktop\computing_bsu\mycalculator\bin\Debug\mycalculator.pdb
+C:\Users\hp\Desktop\computing_bsu\mycalculator\obj\Debug\mycalculator.exe
+C:\Users\hp\Desktop\computing_bsu\mycalculator\obj\Debug\mycalculator.pdb
